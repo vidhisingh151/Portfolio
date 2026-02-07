@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* @keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animated-gradient {
+  background: linear-gradient(
+    120deg,
+    #0f172a,
+    #1e293b,
+    #312e81,
+    #1e1b4b
+  );
+  background-size: 300% 300%;
+  animation: gradientShift 18s ease infinite;
+} */
+
+
+/* .section-gradient {
+  background: linear-gradient(
+    120deg,
+    #020617,
+    #020617,
+    #0f172a
+  );
+  background-size: 200% 200%;
+  animation: gradientShift 25s ease infinite;
+} */
